@@ -1,0 +1,139 @@
+{
+  "name": "sirius-fe-tnlm",
+  "description": "Claude Code plugins for the Frontend TNLM team — workflow automation, testing conventions, and icon tooling.",
+  "owner": {
+    "name": "Frontend TNLM team",
+    "email": "fitzgeral@hubexo.com"
+  },
+  "plugins": [
+    {
+      "name": "workflow",
+      "source": "./plugins/workflow",
+      "description": "Full planner-developer-reviewer TDD workflow with Jira + Figma integration. Three role-agents, four skills, six-phase state machine with human approval gates.",
+      "version": "1.0.0",
+      "author": { "name": "hubexo" },
+      "license": "MIT",
+      "category": "workflow",
+      "tags": [
+        "workflow",
+        "tdd",
+        "jira",
+        "figma",
+        "planner",
+        "developer",
+        "reviewer"
+      ],
+      "agents": [
+        "./agents/implementor.md",
+        "./agents/planner.md",
+        "./agents/run-logger.md",
+        "./agents/developer.md",
+        "./agents/reviewer.md",
+        "./agents/codebase-explorer.md",
+        "./agents/ticket-fetcher.md",
+        "./agents/diff-reviewer.md"
+      ],
+      "skills": [
+        "./skills/_workflow-core",
+        "./skills/planner-skill",
+        "./skills/developer-skill",
+        "./skills/reviewer-skill"
+      ]
+    },
+    {
+      "name": "workflow-v2",
+      "source": "./plugins/workflow-v2",
+      "description": "BETA — Single-entry /implementor TDD workflow. Triage picks quick or full path. Optional --quick/--full flag skips triage. Phase 5 dispatches diff-reviewer + run_checks in parallel. State transitions chain via --then/--then-start. Push runs in a dedicated push-skill. Node.js 20+. Install instead of workflow.",
+      "version": "2.3.0-beta.1",
+      "author": { "name": "hubexo" },
+      "license": "MIT",
+      "category": "workflow",
+      "tags": ["workflow", "tdd", "jira", "figma", "beta", "experimental"],
+      "agents": [
+        "./agents/implementor.md",
+        "./agents/run-logger.md",
+        "./agents/codebase-explorer.md",
+        "./agents/ticket-fetcher.md",
+        "./agents/diff-reviewer.md"
+      ],
+      "skills": [
+        "./skills/_workflow-core",
+        "./skills/planner-skill",
+        "./skills/developer-skill",
+        "./skills/reviewer-skill",
+        "./skills/push-skill",
+        "./skills/quick-skill"
+      ]
+    },
+    {
+      "name": "fe-workflow",
+      "source": "./plugins/fe-workflow",
+      "description": "Single-entry /implementor command (runs in the main conversation so approval gates pause for input) that dispatches a per-phase worker subagent (planner/developer/reviewer/quick = Sonnet, push = Haiku) — heavy work runs in a disposable context and returns only a gate summary, keeping cost and context low. Triage picks quick or full path; full path has 3 gates (plan, implementation, push); review is non-gating unless it finds blockers. Node.js 20+. Promoted from the workflow-v2 beta; install instead of workflow / workflow-v2.",
+      "version": "1.0.0",
+      "author": { "name": "hubexo" },
+      "license": "MIT",
+      "category": "workflow",
+      "tags": ["workflow", "tdd", "jira", "figma", "frontend"],
+      "commands": ["./commands/implementor.md"],
+      "agents": [
+        "./agents/planner-worker.md",
+        "./agents/developer-worker.md",
+        "./agents/reviewer-worker.md",
+        "./agents/quick-worker.md",
+        "./agents/push-worker.md"
+      ],
+      "skills": [
+        "./skills/_workflow-core",
+        "./skills/planner-skill",
+        "./skills/developer-skill",
+        "./skills/reviewer-skill",
+        "./skills/push-skill",
+        "./skills/quick-skill"
+      ]
+    },
+    {
+      "name": "automation-dict",
+      "source": "./plugins/automation-dict",
+      "description": "Maintains public/automation-dict.json — a registry of every data-testid attribute in a React codebase. Three subcommands: update, check, diagnose.",
+      "version": "1.0.0",
+      "author": { "name": "hubexo" },
+      "license": "MIT",
+      "category": "testing",
+      "tags": ["testing", "automation", "react", "testid", "qa"],
+      "skills": ["./skills/automation-dict"]
+    },
+    {
+      "name": "tnlm-font-icon",
+      "source": "./plugins/tnlm-font-icon",
+      "description": "Adds glyphs to the TNLM IcoMoon font icon set. Converts Figma stroke SVGs into filled font glyphs, inserts into icon.svg, and regenerates TTF/WOFF binary font files.",
+      "version": "1.0.0",
+      "author": { "name": "hubexo" },
+      "license": "MIT",
+      "category": "tooling",
+      "tags": ["icons", "figma", "font", "svg", "icomoon", "tnlm"],
+      "skills": ["./skills/new-lm-icon"]
+    },
+    {
+      "name": "add-tnlm-font-icon",
+      "source": "./plugins/add-tnlm-font-icon",
+      "description": "Standalone guide for adding TNLM font icons using an inline Node.js script approach (no Python helper). Simpler alternative to tnlm-font-icon.",
+      "version": "1.0.0",
+      "author": { "name": "hubexo" },
+      "license": "MIT",
+      "category": "tooling",
+      "tags": ["icons", "figma", "font", "tnlm", "node"],
+      "commands": ["./skills/add-tnlm-font-icon.md"]
+    },
+    {
+      "name": "code-review",
+      "source": "./plugins/code-review",
+      "description": "Multi-agent code review of a Bitbucket pull request. Auto-detects workspace/repo from git remote. Optional --comment flag posts inline comments via the Bitbucket REST API.",
+      "version": "1.0.0",
+      "author": { "name": "hubexo" },
+      "license": "MIT",
+      "category": "tooling",
+      "tags": ["code-review", "bitbucket", "pr", "review"],
+      "commands": ["./commands/code-review.md"]
+    }
+  ]
+}

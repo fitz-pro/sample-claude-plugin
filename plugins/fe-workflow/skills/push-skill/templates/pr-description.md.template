@@ -1,0 +1,31 @@
+## {{TICKET_KEY}} — {{TITLE}}
+
+{{JIRA_LINK}}
+
+## What
+{{WHAT_PARAGRAPH}}
+
+## Why
+{{WHY_PARAGRAPH}}
+
+## How
+{{HOW_BULLETS}}
+
+## Acceptance criteria
+{{AC_CHECKLIST}}
+
+## Testing
+- {{TESTS_ADDED}} unit tests added/modified
+- Full test suite: ✅ green
+- Type-check: ✅ green
+- Lint: ✅ green
+- Manual browser verification: {{MANUAL_VERIFICATION_LINE}}
+
+## Screenshots / recordings
+_Developer to attach._
+
+## Notes for reviewer
+{{REVIEWER_NOTES}}
+
+## Followups (separate tickets)
+{{FOLLOWUPS}}

@@ -1,0 +1,5 @@
+{
+  "name": "fe-workflow",
+  "description": "Single-entry Jira-driven TDD workflow for the Frontend TNLM team. The /implementor command (runs in the main conversation so approval gates pause for input) dispatches a per-phase worker subagent (planner/developer/reviewer/quick on Sonnet, push on Haiku) that does the heavy work in a disposable context and returns only a gate summary. Triage picks quick vs full path; full path has 3 gates (plan, implementation, push). Node.js 20+ (no Python). Promoted from the workflow-v2 beta.",
+  "version": "1.0.0"
+}

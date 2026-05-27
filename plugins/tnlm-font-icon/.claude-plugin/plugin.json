@@ -1,0 +1,5 @@
+{
+  "name": "tnlm-font-icon",
+  "description": "Adds glyphs to the TNLM IcoMoon font icon set. Converts Figma stroke SVGs into filled font glyphs, inserts into icon.svg, and regenerates TTF/WOFF binary font files.",
+  "version": "1.0.0"
+}

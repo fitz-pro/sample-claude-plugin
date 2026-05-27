@@ -1,0 +1,5 @@
+{
+  "name": "add-tnlm-font-icon",
+  "description": "Standalone guide for adding TNLM font icons using an inline Node.js script approach (no Python helper). Simpler alternative to tnlm-font-icon.",
+  "version": "1.0.0"
+}

@@ -1,0 +1,5 @@
+{
+  "name": "workflow",
+  "description": "Full planner-developer-reviewer TDD workflow with Jira + Figma integration. Three role-agents, four skills, six-phase state machine with human approval gates.",
+  "version": "1.0.0"
+}

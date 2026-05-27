@@ -1,0 +1,5 @@
+{
+  "name": "workflow-v2",
+  "description": "BETA — Single-entry TDD workflow with Jira + Figma integration. Triage step picks between quick path and full path. State machine drives skill dispatch through the implementor agent. Scripts run on Node.js 20+ (no Python). Not production-stable; pending follow-up fixes from the audit. Install instead of (not alongside) the workflow plugin.",
+  "version": "2.3.0-beta.1"
+}

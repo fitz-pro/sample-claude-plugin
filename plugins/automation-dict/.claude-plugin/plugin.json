@@ -1,0 +1,5 @@
+{
+  "name": "automation-dict",
+  "description": "Maintains public/automation-dict.json — a registry of every data-testid attribute in a React codebase. Three subcommands: update, check, diagnose.",
+  "version": "1.0.0"
+}
