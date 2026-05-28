@@ -9,7 +9,7 @@ This skill is a browser for the plugins in this repo. It reads `.claude-plugin/m
 
 **To install plugins**, use native Claude Code commands (not this skill):
 ```
-/plugin marketplace add https://bitbucket.org/<workspace>/<repo>.git
+/plugin marketplace add https://github.com/<owner>/<repo>.git
 /plugin install <plugin-name>@sirius-fe-tnlm
 ```
 

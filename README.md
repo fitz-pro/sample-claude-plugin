@@ -11,7 +11,7 @@ This repo is a Claude Code plugin marketplace maintained by the Frontend TNLM te
 Add this marketplace to Claude Code once:
 
 ```bash
-/plugin marketplace add https://bitbucket.org/<workspace>/<repo>.git
+/plugin marketplace add https://github.com/<owner>/<repo>.git
 ```
 
 Then install any plugin:
@@ -37,6 +37,7 @@ Update all plugins at any time:
 | [automation-dict](plugins/automation-dict/) | 1.0.0 | testing | testing, automation, react, testid | Maintains `public/automation-dict.json` — a registry of every data-testid in a React codebase. |
 | [tnlm-font-icon](plugins/tnlm-font-icon/) | 1.0.0 | tooling | icons, figma, font, icomoon | Converts Figma stroke SVGs to filled IcoMoon TTF/WOFF font glyphs for the TNLM icon set. |
 | [add-tnlm-font-icon](plugins/add-tnlm-font-icon/) | 1.0.0 | tooling | icons, figma, font, node | Standalone guide for adding TNLM font icons using an inline Node.js script approach. |
+| [code-review](plugins/code-review/) | 1.0.0 | tooling | code-review, bitbucket, pr, review | Multi-agent code review of a Bitbucket PR. Auto-detects workspace/repo from git remote; `--comment` posts inline comments via the Bitbucket REST API. |
 
 ## Auto-install for your team
 
@@ -48,7 +49,7 @@ Add this to your project's `.claude/settings.json` so team members are prompted 
     "sirius-fe-tnlm": {
       "source": {
         "source": "url",
-        "url": "https://bitbucket.org/<workspace>/<repo>.git"
+        "url": "https://github.com/<owner>/<repo>.git"
       }
     }
   }
@@ -128,10 +129,10 @@ If you have this repo cloned and open in Claude Code, the `/marketplace` skill l
 
 ## Private repo auto-updates
 
-Since this is a private Bitbucket repo, background auto-updates require a token in your environment:
+Since this is a private GitHub repo, background auto-updates require auth in your environment. Either run `gh auth login` (and `gh auth setup-git`), or export a token:
 
 ```bash
-export BITBUCKET_TOKEN=<your-app-password-or-repo-token>
+export GITHUB_TOKEN=<your-personal-access-token-or-fine-grained-token>
 ```
 
 Add this to your shell config (`.bashrc`, `.zshrc`) so Claude Code can pull updates at startup without prompting.

@@ -39,6 +39,7 @@ The marketplace skill is pre-installed. Use it to explore available plugins:
 | **automation-dict** | testing | `/automation-dict update\|check\|diagnose` | Python 3.9+ |
 | **tnlm-font-icon** | tooling | `/new-lm-icon` | Python 3.9+, fonttools, Figma MCP |
 | **add-tnlm-font-icon** | tooling | `/add-tnlm-font-icon` | Node.js, Figma MCP |
+| **code-review** | tooling | `/code-review` | `curl`, `$BITBUCKET_TOKEN`, Bitbucket Cloud repo |
 
 ## Plugin Architecture
 
@@ -119,10 +120,12 @@ Architecture (differs from the workflow-v2 beta):
 
 ## Private Repo Setup
 
-This repo is hosted on a private Bitbucket instance. For auto-update commands to work, set:
+This repo is hosted on a private GitHub instance. For auto-update commands to work, authenticate with the `gh` CLI (`gh auth login`) or set a token:
 
 ```bash
-export BITBUCKET_TOKEN=<your-app-password-or-repo-token>
+export GITHUB_TOKEN=<your-personal-access-token-or-fine-grained-token>
 ```
 
-Remote: `https://bitbucket.org/lmreborn/sirius_fe_tnlm.git`
+Remote: `https://github.com/fitz-pro/sample-claude-plugin.git`
+
+> Note: the **code-review** plugin is the exception — it operates on the client's Bitbucket Cloud repository and still uses `$BITBUCKET_TOKEN`. See `plugins/code-review/README.md`.
