@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Isla Renn — UI/UX &amp; Interaction Designer</title>
+  <meta name="description" content="Isla Renn is a UI/UX and interaction designer in Amsterdam crafting interfaces that feel inevitable. Selected work, services and contact." />
+  <meta property="og:title" content="Isla Renn — UI/UX & Interaction Designer" />
+  <meta property="og:description" content="Interfaces that feel inevitable. Folio 2026." />
+  <meta name="theme-color" content="#0a0a0b" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a0a0b'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff6b3d'/%3E%3C/svg%3E" />
+  <link rel="preload" href="assets/fonts/syne-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/inter-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-loading>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__inner">
+      <span class="preloader__name">Isla Renn</span>
+      <span class="preloader__count" id="preloaderCount">00</span>
+    </div>
+  </div>
+
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <a class="header__logo" href="#top" data-hover aria-label="Isla Renn — back to top">
+      <span class="header__logo-mark"></span>
+      <span class="header__logo-text">Isla&nbsp;Renn<sup>®</sup></span>
+    </a>
+    <nav class="header__nav" aria-label="Primary">
+      <a href="#work" data-hover>Work</a>
+      <a href="#about" data-hover>About</a>
+      <a href="#services" data-hover>Services</a>
+      <a href="#contact" data-hover>Contact</a>
+    </nav>
+    <div class="header__right">
+      <span class="header__status"><i></i>Available&nbsp;Q3&nbsp;’26</span>
+      <button class="header__burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="overlayMenu" data-hover>
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Fullscreen menu (mobile) -->
+  <div class="menu" id="overlayMenu" aria-hidden="true">
+    <nav class="menu__links" aria-label="Menu">
+      <a href="#work"><em>01</em>Work</a>
+      <a href="#about"><em>02</em>About</a>
+      <a href="#services"><em>03</em>Services</a>
+      <a href="#contact"><em>04</em>Contact</a>
+    </nav>
+    <div class="menu__foot">
+      <a href="mailto:hello@islarenn.design">hello@islarenn.design</a>
+      <span>Amsterdam, NL</span>
+    </div>
+  </div>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <canvas class="hero__canvas" id="glCanvas" aria-hidden="true"></canvas>
+      <div class="hero__fade" aria-hidden="true"></div>
+
+      <div class="hero__meta">
+        <span data-reveal>Folio — 2026</span>
+        <span data-reveal>UI/UX &amp; Interaction</span>
+        <span data-reveal>Amsterdam, NL</span>
+      </div>
+
+      <h1 class="hero__title">
+        <span class="hero__line"><span class="split" data-split>ISLA</span></span>
+        <span class="hero__line hero__line--accent">
+          <span class="split" data-split>RENN</span>
+          <svg class="hero__asterisk" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M50 5 L58 38 L92 30 L64 50 L92 70 L58 62 L50 95 L42 62 L8 70 L36 50 L8 30 L42 38 Z" fill="currentColor"/>
+          </svg>
+        </span>
+      </h1>
+
+      <p class="hero__sub" data-reveal>
+        I design interfaces that feel <em>inevitable</em> — products people
+        understand before they think about them.
+      </p>
+
+      <div class="hero__bottom">
+        <a class="hero__scroll" href="#work" data-hover>
+          <span>Scroll</span>
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v12M3 8.5 8 13.5 13 8.5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+        <span class="hero__count" data-reveal>8 yrs · 40+ products</span>
+      </div>
+    </section>
+
+    <!-- ============ MARQUEE ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Product Design — Design Systems — Motion — Prototyping — Research —&nbsp;</span>
+        <span>Product Design — Design Systems — Motion — Prototyping — Research —&nbsp;</span>
+      </div>
+    </div>
+
+    <!-- ============ WORK ============ -->
+    <section class="work" id="work">
+      <div class="section-head">
+        <h2 class="section-head__title"><span class="split" data-split-scroll>Selected Work</span></h2>
+        <span class="section-head__index">(01)</span>
+      </div>
+
+      <div class="work__pin" id="workPin">
+        <div class="work__track" id="workTrack">
+
+          <article class="card" data-hover-card>
+            <a class="card__link" href="#contact" data-hover aria-label="Lumen case study">
+              <div class="card__visual card__visual--ember">
+                <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <defs>
+                    <radialGradient id="g1" cx="30%" cy="25%" r="90%">
+                      <stop offset="0%" stop-color="#3a1c12"/><stop offset="55%" stop-color="#16100d"/><stop offset="100%" stop-color="#0c0a09"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="640" height="480" fill="url(#g1)"/>
+                  <circle cx="500" cy="110" r="150" fill="#ff6b3d" opacity=".14"/>
+                  <rect x="90" y="120" width="300" height="280" rx="22" fill="#141210" stroke="#2c241f"/>
+                  <rect x="118" y="152" width="120" height="14" rx="7" fill="#ff6b3d"/>
+                  <rect x="118" y="186" width="244" height="8" rx="4" fill="#3d342d"/>
+                  <rect x="118" y="204" width="190" height="8" rx="4" fill="#2c241f"/>
+                  <rect x="118" y="248" width="244" height="64" rx="12" fill="#1d1814"/>
+                  <rect x="136" y="270" width="80" height="10" rx="5" fill="#574437"/>
+                  <circle cx="338" cy="280" r="14" fill="#ff6b3d"/>
+                  <rect x="118" y="328" width="244" height="44" rx="12" fill="#1d1814"/>
+                  <rect x="136" y="345" width="60" height="10" rx="5" fill="#3d342d"/>
+                  <path d="M430 360 C470 290 520 330 560 250" fill="none" stroke="#ff6b3d" stroke-width="3"/>
+                  <circle cx="560" cy="250" r="6" fill="#ff6b3d"/>
+                </svg>
+              </div>
+              <div class="card__info">
+                <span class="card__index">01</span>
+                <h3 class="card__title">Lumen</h3>
+                <p class="card__desc">Banking that explains itself — a fintech app rebuilt around plain language.</p>
+                <div class="card__tags"><span>Fintech</span><span>Mobile</span><span>2025</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="card" data-hover-card>
+            <a class="card__link" href="#contact" data-hover aria-label="Aether OS case study">
+              <div class="card__visual card__visual--violet">
+                <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <defs>
+                    <radialGradient id="g2" cx="70%" cy="20%" r="90%">
+                      <stop offset="0%" stop-color="#231447"/><stop offset="55%" stop-color="#120e1d"/><stop offset="100%" stop-color="#0b0a10"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="640" height="480" fill="url(#g2)"/>
+                  <circle cx="140" cy="380" r="170" fill="#6c4bd8" opacity=".13"/>
+                  <g transform="rotate(-6 320 240)">
+                    <rect x="150" y="110" width="200" height="130" rx="16" fill="#171225" stroke="#2c2347"/>
+                    <rect x="290" y="200" width="200" height="130" rx="16" fill="#1b1530" stroke="#352a58"/>
+                    <rect x="210" y="280" width="170" height="110" rx="16" fill="#171225" stroke="#2c2347"/>
+                  </g>
+                  <rect x="318" y="226" width="90" height="10" rx="5" fill="#8f6bff"/>
+                  <rect x="318" y="248" width="140" height="7" rx="3.5" fill="#403363"/>
+                  <rect x="318" y="264" width="110" height="7" rx="3.5" fill="#2c2347"/>
+                  <circle cx="470" cy="120" r="34" fill="none" stroke="#8f6bff" stroke-width="2" stroke-dasharray="5 7"/>
+                  <circle cx="470" cy="120" r="5" fill="#8f6bff"/>
+                </svg>
+              </div>
+              <div class="card__info">
+                <span class="card__index">02</span>
+                <h3 class="card__title">Aether OS</h3>
+                <p class="card__desc">A spatial design system — 120 components for an AR productivity platform.</p>
+                <div class="card__tags"><span>Design System</span><span>Spatial</span><span>2024</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="card" data-hover-card>
+            <a class="card__link" href="#contact" data-hover aria-label="Pollen case study">
+              <div class="card__visual card__visual--sage">
+                <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <defs>
+                    <radialGradient id="g3" cx="25%" cy="75%" r="95%">
+                      <stop offset="0%" stop-color="#15301f"/><stop offset="55%" stop-color="#0e1712"/><stop offset="100%" stop-color="#0a0d0b"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="640" height="480" fill="url(#g3)"/>
+                  <circle cx="540" cy="90" r="130" fill="#56c98c" opacity=".12"/>
+                  <g>
+                    <rect x="110" y="140" width="130" height="200" rx="18" fill="#121b15" stroke="#23362a"/>
+                    <rect x="255" y="110" width="130" height="230" rx="18" fill="#15211a" stroke="#2c4434"/>
+                    <rect x="400" y="150" width="130" height="190" rx="18" fill="#121b15" stroke="#23362a"/>
+                  </g>
+                  <circle cx="175" cy="195" r="26" fill="#56c98c" opacity=".85"/>
+                  <rect x="138" y="248" width="74" height="8" rx="4" fill="#31503d"/>
+                  <rect x="138" y="266" width="52" height="8" rx="4" fill="#23362a"/>
+                  <circle cx="320" cy="175" r="26" fill="#9fe6bf"/>
+                  <rect x="283" y="232" width="74" height="8" rx="4" fill="#3c6149"/>
+                  <rect x="283" y="250" width="58" height="8" rx="4" fill="#2c4434"/>
+                  <circle cx="465" cy="205" r="26" fill="#56c98c" opacity=".55"/>
+                  <rect x="428" y="258" width="74" height="8" rx="4" fill="#31503d"/>
+                  <path d="M120 410 H520" stroke="#2c4434" stroke-width="2" stroke-dasharray="2 8"/>
+                </svg>
+              </div>
+              <div class="card__info">
+                <span class="card__index">03</span>
+                <h3 class="card__title">Pollen</h3>
+                <p class="card__desc">Community commerce for makers — marketplace, social feed and checkout in one flow.</p>
+                <div class="card__tags"><span>Marketplace</span><span>Web</span><span>2024</span></div>
+              </div>
+            </a>
+          </article>
+
+          <article class="card" data-hover-card>
+            <a class="card__link" href="#contact" data-hover aria-label="Vanta Studio case study">
+              <div class="card__visual card__visual--blue">
+                <svg viewBox="0 0 640 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                  <defs>
+                    <radialGradient id="g4" cx="75%" cy="80%" r="95%">
+                      <stop offset="0%" stop-color="#0f2438"/><stop offset="55%" stop-color="#0c1219"/><stop offset="100%" stop-color="#090b0e"/>
+                    </radialGradient>
+                  </defs>
+                  <rect width="640" height="480" fill="url(#g4)"/>
+                  <circle cx="120" cy="120" r="140" fill="#4da3ff" opacity=".10"/>
+                  <rect x="120" y="120" width="400" height="240" rx="18" fill="#0e151d" stroke="#1d2c3d"/>
+                  <rect x="120" y="120" width="400" height="36" rx="18" fill="#13202d"/>
+                  <circle cx="146" cy="138" r="5" fill="#4da3ff"/>
+                  <circle cx="164" cy="138" r="5" fill="#1d2c3d"/>
+                  <circle cx="182" cy="138" r="5" fill="#1d2c3d"/>
+                  <rect x="150" y="190" width="150" height="16" rx="8" fill="#4da3ff"/>
+                  <rect x="150" y="222" width="220" height="8" rx="4" fill="#27405a"/>
+                  <rect x="150" y="240" width="180" height="8" rx="4" fill="#1d2c3d"/>
+                  <rect x="150" y="282" width="96" height="34" rx="17" fill="none" stroke="#4da3ff" stroke-width="2"/>
+                  <rect x="404" y="178" width="86" height="150" rx="12" fill="#13202d"/>
+                  <rect x="420" y="196" width="54" height="54" rx="10" fill="#1d2c3d"/>
+                  <rect x="420" y="262" width="54" height="7" rx="3.5" fill="#27405a"/>
+                  <rect x="420" y="278" width="38" height="7" rx="3.5" fill="#1d2c3d"/>
+                </svg>
+              </div>
+              <div class="card__info">
+                <span class="card__index">04</span>
+                <h3 class="card__title">Vanta Studio</h3>
+                <p class="card__desc">A portfolio engine for creative studios — CMS, motion presets, zero templates feel.</p>
+                <div class="card__tags"><span>Web Platform</span><span>Motion</span><span>2023</span></div>
+              </div>
+            </a>
+          </article>
+
+          <div class="card card--end">
+            <a class="card__more" href="mailto:hello@islarenn.design" data-hover>
+              <span>Full archive<br/>on request</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about">
+      <div class="section-head">
+        <h2 class="section-head__title"><span class="split" data-split-scroll>About</span></h2>
+        <span class="section-head__index">(02)</span>
+      </div>
+
+      <p class="about__statement" data-words>
+        For eight years I’ve turned ambiguous problems into products people
+        don’t have to think about. I work where strategy meets craft —
+        sketching systems, prototyping motion, and shipping pixels with the
+        engineers who build them.
+      </p>
+
+      <div class="about__grid">
+        <div class="about__stat" data-reveal><strong data-counter="8">0</strong><span>Years in practice</span></div>
+        <div class="about__stat" data-reveal><strong data-counter="40" data-suffix="+">0</strong><span>Products shipped</span></div>
+        <div class="about__stat" data-reveal><strong data-counter="12">0</strong><span>Design awards</span></div>
+        <div class="about__stat" data-reveal><strong data-counter="6">0</strong><span>Countries worked in</span></div>
+      </div>
+
+      <div class="about__foot" data-reveal>
+        <span>Previously at</span>
+        <p>Framer · Booking.com · Studio&nbsp;Dumbar · Freelance for seed-to-series-B startups</p>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="services" id="services">
+      <div class="section-head">
+        <h2 class="section-head__title"><span class="split" data-split-scroll>Services</span></h2>
+        <span class="section-head__index">(03)</span>
+      </div>
+
+      <ul class="services__list">
+        <li class="service" data-hover data-reveal>
+          <span class="service__num">01</span>
+          <h3 class="service__name">Product Design</h3>
+          <p class="service__desc">End-to-end: discovery, flows, UI, handoff. From zero-to-one or a re-platform.</p>
+          <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </li>
+        <li class="service" data-hover data-reveal>
+          <span class="service__num">02</span>
+          <h3 class="service__name">Design Systems</h3>
+          <p class="service__desc">Token architecture, component libraries, docs your engineers actually read.</p>
+          <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </li>
+        <li class="service" data-hover data-reveal>
+          <span class="service__num">03</span>
+          <h3 class="service__name">Motion &amp; Interaction</h3>
+          <p class="service__desc">Micro-interactions and transitions that carry meaning, not decoration.</p>
+          <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </li>
+        <li class="service" data-hover data-reveal>
+          <span class="service__num">04</span>
+          <h3 class="service__name">Prototyping &amp; Research</h3>
+          <p class="service__desc">High-fidelity prototypes, usability rounds, and the evidence to decide.</p>
+          <svg class="service__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ CONTACT / FOOTER ============ -->
+    <footer class="contact" id="contact">
+      <p class="contact__kicker" data-reveal>Have an idea worth building?</p>
+      <a class="contact__cta" href="mailto:hello@islarenn.design" data-magnetic data-hover>
+        <span class="split" data-split-scroll>LET’S&nbsp;TALK</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </a>
+      <a class="contact__email" href="mailto:hello@islarenn.design" data-hover data-reveal>hello@islarenn.design</a>
+
+      <div class="contact__bottom">
+        <span>© 2026 Isla Renn</span>
+        <nav class="contact__social" aria-label="Social">
+          <a href="#" data-hover>Dribbble</a>
+          <a href="#" data-hover>LinkedIn</a>
+          <a href="#" data-hover>X</a>
+          <a href="#" data-hover>Instagram</a>
+        </nav>
+        <span class="contact__time">AMS <time id="localTime">00:00</time></span>
+        <a class="contact__top" href="#top" data-hover>Back to top ↑</a>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/three.min.js"></script>
+  <script src="assets/js/webgl.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
